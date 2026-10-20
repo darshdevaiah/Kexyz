@@ -596,25 +596,55 @@ function KeyboardVisualizer({
   onKeyClick?: (k: string) => void;
 }) {
   return (
-    <div style={{ display: "flex", flexDirection: "column", gap: 6, padding: "16px 20px", background: "#0a0d0b", borderRadius: 12, border: "1px solid rgba(182,243,107,0.1)" }}>
+    <div
+      className="viz-container"
+      style={{
+        display: "flex",
+        flexDirection: "column",
+        gap: 6,
+        padding: "16px 20px",
+        background: "#0a0d0b",
+        borderRadius: 12,
+        border: "1px solid rgba(182,243,107,0.1)",
+        width: "100%",
+        boxSizing: "border-box",
+      }}
+    >
       {VIZ_KEYS.map((row, ri) => (
-        <div key={ri} style={{ display: "flex", gap: 5, justifyContent: "center" }}>
+        <div
+          key={ri}
+          className="viz-row"
+          style={{
+            display: "flex",
+            gap: 5,
+            justifyContent: "center",
+            width: "100%",
+          }}
+        >
           {row.map((k) => {
             const hit = pressedKey.toUpperCase() === k;
             return (
               <div
                 key={k}
+                className="viz-key"
                 onClick={() => onKeyClick?.(k)}
                 style={{
-                  width: 32, height: 32, borderRadius: 6, display: "flex",
-                  alignItems: "center", justifyContent: "center",
-                  fontSize: 11, fontWeight: 700,
+                  width: 32,
+                  height: 32,
+                  borderRadius: 6,
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  fontSize: 11,
+                  fontWeight: 700,
                   cursor: "pointer",
                   background: hit ? "#B6F36B" : "#161e17",
                   color: hit ? "#090B0A" : "#4a5e4d",
                   border: `1px solid ${hit ? "#B6F36B" : "#2a332c"}`,
                   boxShadow: hit ? "0 0 12px rgba(182,243,107,0.6)" : "none",
                   transition: "all 0.1s ease",
+                  userSelect: "none",
+                  boxSizing: "border-box",
                 }}
               >
                 {k}
@@ -864,7 +894,7 @@ export default function HomePage() {
               return (
                 <div
                   key={pack.id}
-                  className="card"
+                  className="card sound-card"
                   style={{
                     display: "flex",
                     flexDirection: "column",
@@ -874,14 +904,15 @@ export default function HomePage() {
                     gap: 16,
                   }}
                 >
-                  <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 12 }}>
+                  <div className="sound-card-header" style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 12 }}>
                     <PackIcon id={pack.id} />
-                    <h3 style={{ fontSize: 16, fontWeight: 700, color: "#F5F7F4", margin: 0, letterSpacing: "-0.01em" }}>
+                    <h3 className="sound-card-title" style={{ fontSize: 16, fontWeight: 700, color: "#F5F7F4", margin: 0, letterSpacing: "-0.01em" }}>
                       {pack.name}
                     </h3>
                   </div>
-                  <div style={{ display: "flex", gap: 8, width: "100%", marginTop: "auto" }}>
+                  <div className="sound-card-actions" style={{ display: "flex", gap: 8, width: "100%", marginTop: "auto" }}>
                     <button
+                      className="sound-card-btn sound-card-preview"
                       onClick={() => triggerSound("", pack.id)}
                       style={{
                         flex: 1,
@@ -907,6 +938,7 @@ export default function HomePage() {
                       Preview
                     </button>
                     <button
+                      className="sound-card-btn sound-card-select"
                       onClick={() => setActivePackId(pack.id)}
                       style={{
                         flex: 1,
@@ -951,8 +983,8 @@ export default function HomePage() {
               <div className="dot" style={{ background: "#ff5f56" }} />
               <div className="dot" style={{ background: "#febc2e" }} />
               <div className="dot" style={{ background: "#28c840" }} />
-              <span style={{ fontSize: 13, color: "#A2AAA4", marginLeft: 8 }}>Kexyz Playground</span>
-              <div style={{
+              <span className="playground-title-text" style={{ fontSize: 13, color: "#A2AAA4", marginLeft: 8 }}>Kexyz Playground</span>
+              <div className="playground-active-badge" style={{
                 marginLeft: "auto", display: "flex", alignItems: "center", gap: 8,
                 background: meta.accentDim, border: `1px solid ${meta.accent}30`,
                 borderRadius: 8, padding: "4px 12px",
@@ -964,9 +996,9 @@ export default function HomePage() {
 
             <div style={{ padding: "32px 28px", display: "grid", gridTemplateColumns: "1fr 340px", gap: 28 }} className="playground-body">
               {/* Left: typing area + visualizer */}
-              <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
+              <div className="playground-main-col" style={{ display: "flex", flexDirection: "column", gap: 20 }}>
                 {/* Pack selector */}
-                <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+                <div className="pack-selector" style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
                   {soundPacks.map(p => {
                     const pm = PACK_META[p.id] ?? PACK_META.mechanical;
                     const active = p.id === activePackId;
@@ -974,6 +1006,7 @@ export default function HomePage() {
                       <button
                         key={p.id}
                         onClick={() => setActivePackId(p.id)}
+                        className="pack-selector-btn"
                         style={{
                           padding: "6px 14px", borderRadius: 8, fontSize: 12, fontWeight: 600,
                           cursor: "pointer", transition: "all 0.15s",
@@ -994,6 +1027,7 @@ export default function HomePage() {
                   onInput={handleInput}
                   rows={6}
                   placeholder="Start typing and hear your keyboard come alive..."
+                  className="playground-textarea"
                   style={{
                     background: "#0a0d0b",
                     border: "1px solid rgba(182,243,107,0.15)",
@@ -1006,6 +1040,7 @@ export default function HomePage() {
                     outline: "none",
                     fontFamily: "inherit",
                     width: "100%",
+                    boxSizing: "border-box",
                     transition: "border-color 0.2s",
                   }}
                   onFocus={e => e.currentTarget.style.borderColor = "rgba(182,243,107,0.4)"}
@@ -1016,11 +1051,11 @@ export default function HomePage() {
               </div>
 
               {/* Right: controls + waveform */}
-              <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
+              <div className="playground-side-col" style={{ display: "flex", flexDirection: "column", gap: 24 }}>
                 <WaveformPanel active={waveActive} />
 
                 {/* Volume */}
-                <div style={{
+                <div className="playground-volume-card" style={{
                   background: "#0a0d0b", border: "1px solid rgba(182,243,107,0.1)",
                   borderRadius: 12, padding: "20px",
                 }}>
@@ -1163,9 +1198,139 @@ export default function HomePage() {
           .packs-grid { grid-template-columns: repeat(2, 1fr) !important; }
         }
         @media (max-width: 640px) {
-          .packs-grid  { grid-template-columns: 1fr !important; }
-          .custom-grid { grid-template-columns: 1fr !important; }
-          .playground-body { grid-template-columns: 1fr !important; }
+          /* Sound Library compact cards */
+          .packs-grid {
+            grid-template-columns: 1fr !important;
+            gap: 10px !important;
+          }
+          .sound-card {
+            padding: 10px 14px !important;
+            gap: 10px !important;
+            border-radius: 12px !important;
+          }
+          .sound-card:hover {
+            transform: none !important;
+          }
+          .sound-card-header {
+            flex-direction: row !important;
+            align-items: center !important;
+            gap: 12px !important;
+          }
+          .pack-icon-box,
+          .sound-card-header > div:first-child {
+            width: 38px !important;
+            height: 38px !important;
+            margin-bottom: 0 !important;
+            border-radius: 9px !important;
+            flex-shrink: 0 !important;
+          }
+          .sound-card-header svg {
+            width: 20px !important;
+            height: 20px !important;
+          }
+          .sound-card-title {
+            font-size: 15px !important;
+            font-weight: 700 !important;
+            line-height: 1.2 !important;
+          }
+          .sound-card-actions {
+            display: flex !important;
+            gap: 8px !important;
+            width: 100% !important;
+            margin-top: 0 !important;
+          }
+          .sound-card-btn {
+            min-height: 38px !important;
+            padding: 8px 12px !important;
+            font-size: 12.5px !important;
+            border-radius: 8px !important;
+          }
+
+          /* Playground responsive layout */
+          .playground-panel {
+            border-radius: 14px !important;
+          }
+          .playground-topbar {
+            padding: 10px 14px !important;
+            gap: 8px !important;
+          }
+          .playground-title-text {
+            font-size: 12px !important;
+            margin-left: 4px !important;
+          }
+          .playground-active-badge {
+            padding: 3px 8px !important;
+            font-size: 11px !important;
+          }
+          .playground-body {
+            grid-template-columns: 1fr !important;
+            padding: 14px 12px !important;
+            gap: 18px !important;
+          }
+          .playground-main-col,
+          .playground-side-col {
+            min-width: 0 !important;
+            width: 100% !important;
+            gap: 16px !important;
+          }
+          .pack-selector {
+            display: flex !important;
+            flex-wrap: wrap !important;
+            gap: 6px !important;
+            width: 100% !important;
+          }
+          .pack-selector-btn {
+            padding: 6px 10px !important;
+            font-size: 11.5px !important;
+            line-height: 1.2 !important;
+            border-radius: 6px !important;
+            white-space: nowrap !important;
+          }
+          .playground-textarea {
+            padding: 12px 14px !important;
+            font-size: 14px !important;
+            width: 100% !important;
+            box-sizing: border-box !important;
+          }
+          .playground-volume-card {
+            padding: 14px !important;
+          }
+
+          /* Keyboard Visualizer on mobile */
+          .viz-container {
+            padding: 10px 4px !important;
+            gap: 4px !important;
+            width: 100% !important;
+            box-sizing: border-box !important;
+          }
+          .viz-row {
+            display: flex !important;
+            justify-content: center !important;
+            gap: 3px !important;
+            width: 100% !important;
+          }
+          .viz-key {
+            flex: 0 0 clamp(20px, 6.8vw, 29px) !important;
+            width: clamp(20px, 6.8vw, 29px) !important;
+            height: clamp(26px, 7.8vw, 32px) !important;
+            font-size: 10px !important;
+            border-radius: 4px !important;
+          }
+
+          /* Custom grid & sections on mobile */
+          .custom-grid {
+            grid-template-columns: 1fr !important;
+            gap: 32px !important;
+          }
+          .upload-zone {
+            padding: 24px 16px !important;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .container-xl {
+            padding-inline: 16px !important;
+          }
         }
         /* ─── 3D Hero Keyboard ─────────────────────────────────── */
         .hero-kb-stage {
