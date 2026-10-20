@@ -877,7 +877,7 @@ export default function HomePage() {
       {/* ═══════════════ SOUND PACKS ═════════════════════════════════════ */}
       <section id="sound-packs" style={{ padding: "80px 0" }}>
         <div className="container-xl">
-          <div style={{ marginBottom: 48 }}>
+          <div style={{ marginBottom: 48 }} className="sound-lib-header">
             <span className="section-label">Sound Library</span>
             <h2 className="section-title">Find your sound.</h2>
             <p className="section-sub">Twenty distinct sonic profiles. Completely different vibes. One setup.</p>
@@ -1199,14 +1199,20 @@ export default function HomePage() {
         }
         @media (max-width: 640px) {
           /* Sound Library compact cards */
+          #sound-packs {
+            padding: 44px 0 !important;
+          }
+          .sound-lib-header {
+            margin-bottom: 20px !important;
+          }
           .packs-grid {
-            grid-template-columns: 1fr !important;
-            gap: 10px !important;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) !important;
+            gap: 8px !important;
           }
           .sound-card {
-            padding: 10px 14px !important;
-            gap: 10px !important;
-            border-radius: 12px !important;
+            padding: 8px !important;
+            gap: 6px !important;
+            border-radius: 10px !important;
           }
           .sound-card:hover {
             transform: none !important;
@@ -1214,36 +1220,48 @@ export default function HomePage() {
           .sound-card-header {
             flex-direction: row !important;
             align-items: center !important;
-            gap: 12px !important;
+            gap: 7px !important;
+            min-width: 0 !important;
+            width: 100% !important;
           }
           .pack-icon-box,
           .sound-card-header > div:first-child {
-            width: 38px !important;
-            height: 38px !important;
+            width: 24px !important;
+            height: 24px !important;
             margin-bottom: 0 !important;
-            border-radius: 9px !important;
+            border-radius: 6px !important;
             flex-shrink: 0 !important;
           }
           .sound-card-header svg {
-            width: 20px !important;
-            height: 20px !important;
+            width: 13px !important;
+            height: 13px !important;
           }
           .sound-card-title {
-            font-size: 15px !important;
+            font-size: 12px !important;
             font-weight: 700 !important;
             line-height: 1.2 !important;
+            white-space: nowrap !important;
+            overflow: hidden !important;
+            text-overflow: ellipsis !important;
           }
           .sound-card-actions {
             display: flex !important;
-            gap: 8px !important;
+            gap: 5px !important;
             width: 100% !important;
             margin-top: 0 !important;
           }
           .sound-card-btn {
-            min-height: 38px !important;
-            padding: 8px 12px !important;
-            font-size: 12.5px !important;
-            border-radius: 8px !important;
+            height: 26px !important;
+            min-height: 26px !important;
+            padding: 3px 6px !important;
+            font-size: 10.5px !important;
+            font-weight: 600 !important;
+            border-radius: 6px !important;
+            gap: 3px !important;
+          }
+          .sound-card-preview svg {
+            width: 9px !important;
+            height: 9px !important;
           }
 
           /* Playground responsive layout */
