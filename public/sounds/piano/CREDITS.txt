@@ -1,0 +1,11 @@
+Piano Sound Effects - Credits and Licensing
+============================================
+
+Recordings:
+- C3.wav, Ds3.wav, Fs3.wav, A3.wav, C4.wav, Ds4.wav, Fs4.wav, A4.wav, C5.wav, Ds5.wav, Fs5.wav, A5.wav, C6.wav:
+  Instrument: Yamaha C5 Grand Piano
+  Recorded by: Alexander Holm ("Salamander Grand Piano v3")
+  License: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+  Source: https://sfzinstruments.github.io/pianos/salamander/
+          https://github.com/sfzinstruments/SalamanderGrandPiano
+          https://tonejs.github.io/audio/salamander/

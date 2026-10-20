@@ -1,0 +1,17 @@
+Shotgun Sound Effects - Credits and Licensing
+================================================
+
+Source:
+Free Firearms SFX Library (by Ben Jaszczak / buddingmonkey)
+Original multi-channel 24-bit 96kHz field recordings of live firearm discharges.
+
+Recordings utilized:
+- Charles Daly FTAW 12 Gauge Pump-Action Shotgun
+- Benelli Nova 12 Gauge Pump-Action Shotgun
+- Winchester Model 12 12 Gauge Pump-Action Shotgun
+- Mossberg Model 190 12 Gauge Bolt-Action Shotgun
+
+License:
+Creative Commons Zero (CC0 1.0 Universal) - Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+No copyright; free to use, modify, and distribute without restriction.

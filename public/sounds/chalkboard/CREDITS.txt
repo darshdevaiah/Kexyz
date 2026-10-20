@@ -1,0 +1,13 @@
+Chalkboard Sound Effects - Credits and Licensing
+=================================================
+
+Recordings:
+- chalk_1.wav, chalk_2.wav, chalk_3.wav, chalk_4.wav:
+  Recorded by: Tomproberts ("Chalkboard-writing")
+  License: Creative Commons Zero v1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://commons.wikimedia.org/wiki/File:Chalkboard-writing.ogg
+
+- chalk_5.wav, chalk_long.wav:
+  Recorded by: fattirewhitey ("264944 chalk-on-chalkboard")
+  License: Creative Commons Zero v1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://commons.wikimedia.org/wiki/File:264944_chalk-on-chalkboard.wav (Freesound ID: 264944)

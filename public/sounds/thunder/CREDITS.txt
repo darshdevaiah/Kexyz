@@ -1,0 +1,18 @@
+Thunder Sound Effects - Credits and Licensing
+==============================================
+
+Recordings:
+- thunder_1.wav, thunder_2.wav, thunder_3.wav:
+  Recorded by: Jonathan Hunt ("Thunder Claps")
+  License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Thunder_Claps.ogg
+
+- thunder_4.wav, thunder_long.wav:
+  Recorded by: Richard Humphries ("Nosferatu thunderclap", Freesound sample 2525)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Nosferatu_thunderclap_-_Richard_Humphries.wav
+
+- thunder_5.wav:
+  Recorded by: A. Whyborn ("Lightning Recorded In Groningen")
+  License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Lightning_Recorded_In_Groningen_2018-05-13_01.wav

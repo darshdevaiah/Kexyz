@@ -1,0 +1,13 @@
+Rubber Duck Sound Effects - Credits and Licensing
+=================================================
+
+Recordings:
+- duck_1.wav, duck_3.wav, duck_5.wav:
+  Recorded by: qubodup ("Squeaky Toy Squeaks", Sound #827431)
+  License: Creative Commons Zero 1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://freesound.org/people/qubodup/sounds/827431/
+
+- duck_2.wav, duck_4.wav, duck_long.wav:
+  Recorded by: csaszi ("rubber duck -CsG-.wav", Sound #350917)
+  License: Creative Commons Zero 1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://freesound.org/people/csaszi/sounds/350917/

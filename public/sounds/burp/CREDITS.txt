@@ -1,0 +1,13 @@
+Burp Sound Effects - Credits and Licensing
+===========================================
+
+Recordings:
+- burp_1.wav, burp_2.wav, burp_3.wav, burp_4.wav, burp_long.wav:
+  Recorded by: Yukterez ("Roaring Burps")
+  License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Roaring_Burps.ogg
+
+- burp_5.wav:
+  Recorded by: ezwa ("Burp", PDSounds record 647)
+  License: Public Domain (CC0 / PDSounds)
+  Source: https://commons.wikimedia.org/wiki/File:Burp.ogg

@@ -1,0 +1,13 @@
+Dog Bark Sound Effects - Credits and Licensing
+==============================================
+
+Recordings:
+- bark_1.wav, bark_2.wav, bark_3.wav:
+  Recorded by: Amada44 ("Barking of a dog")
+  License: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Barking_of_a_dog.ogg
+
+- bark_4.wav, bark_5.wav, bark_6.wav:
+  Recorded by: Amada44 ("Barking of a dog 2")
+  License: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Barking_of_a_dog_2.ogg

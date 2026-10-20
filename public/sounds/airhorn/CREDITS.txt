@@ -1,0 +1,18 @@
+Air Horn Sound Effects - Credits and Licensing
+==============================================
+
+Recordings:
+- horn_1.wav, horn_3.wav, horn_long.wav:
+  Recorded by: WeenyBeany ("Sound of American Train Horn Nathan Airchime K5LA")
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  Source: https://commons.wikimedia.org/wiki/File:Sound_of_American_Train_Horn_Nathan_Airchime_K5LA.ogg
+
+- horn_2.wav, horn_5.wav:
+  Recorded by: HarveyHenkelmann ("Leslie S-5T Supertyfon 5-chime air horn")
+  License: Creative Commons Zero v1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://commons.wikimedia.org/wiki/File:Leslie_S-5T.ogg
+
+- horn_4.wav:
+  Recorded by: HarveyHenkelmann ("Nathan M5 5-chime air horn")
+  License: Creative Commons Zero v1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://commons.wikimedia.org/wiki/File:Nathan_M5.ogg

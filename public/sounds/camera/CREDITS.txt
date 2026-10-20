@@ -1,0 +1,13 @@
+Camera Sound Effects - Credits and Licensing
+============================================
+
+Recordings:
+- camera_1.wav, camera_2.wav:
+  Recorded by: Kodack ("Camera Shutter Click", Sound #271010)
+  License: Creative Commons Zero 1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://freesound.org/people/Kodack/sounds/271010/
+
+- camera_3.wav, camera_4.wav, camera_5.wav, camera_long.wav:
+  Recorded by: Smial ("Auslösegeräusch SLR Serienaufnahme mit AF Schärfepriorität")
+  License: Creative Commons Zero 1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://commons.wikimedia.org/wiki/File:Ausl%C3%B6seger%C3%A4usch_SLR_Serienaufnahme_mit_AF_Sch%C3%A4rfepriorit%C3%A4t.ogg

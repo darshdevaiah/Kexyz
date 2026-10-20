@@ -1,0 +1,23 @@
+Notification Sound Effects - Credits and Licensing
+==================================================
+
+Recordings:
+- notif_1.wav, notif_5.wav:
+  Recorded by: ChristopherJngs ("Phone chime.wav", Sound #666296)
+  License: Creative Commons Zero 1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://freesound.org/people/ChristopherJngs/sounds/666296/
+
+- notif_2.wav:
+  Recorded by: Rickplayer ("Notification Sound", Sound #530480)
+  License: Creative Commons Zero 1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://freesound.org/people/Rickplayer/sounds/530480/
+
+- notif_3.wav, notif_long.wav:
+  Recorded by: Walechon24 ("Chime.wav")
+  License: Creative Commons Zero 1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://commons.wikimedia.org/wiki/File:Chime.wav
+
+- notif_4.wav:
+  Recorded by: Rickplayer ("Notification sound 2", Sound #530482)
+  License: Creative Commons Zero 1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://freesound.org/people/Rickplayer/sounds/530482/

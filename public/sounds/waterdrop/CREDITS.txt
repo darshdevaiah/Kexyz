@@ -1,0 +1,8 @@
+Water Drop Sound Effects - Credits and Licensing
+================================================
+
+Recordings:
+- waterdrop_1.wav, waterdrop_2.wav, waterdrop_3.wav, waterdrop_4.wav, waterdrop_5.wav, waterdrop_6.wav:
+  Recorded by: ZooFari ("Water drops dripping")
+  License: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
+  Source: https://commons.wikimedia.org/wiki/File:Water_drops_dripping.ogg

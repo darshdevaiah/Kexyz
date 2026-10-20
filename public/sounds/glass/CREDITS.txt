@@ -1,0 +1,23 @@
+Glass Break Sound Effects - Credits and Licensing
+=================================================
+
+Recordings:
+- glass_1.wav, glass_6.wav, glass_long.wav:
+  Recorded & Produced by: 221Beimesche ("glass shattering", Sound #336425)
+  License: Creative Commons Zero 1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://freesound.org/people/221Beimesche/sounds/336425/
+
+- glass_2.wav:
+  Recorded & Produced by: datasoundsample ("Glass shatter", Sound #41348)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  Source: https://freesound.org/people/datasoundsample/sounds/41348/
+
+- glass_3.wav, glass_4.wav:
+  Recorded & Produced by: spookymodem ("Bottle Shattering.wav", Sound #202093)
+  License: Creative Commons Zero 1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://freesound.org/people/spookymodem/sounds/202093/
+
+- glass_5.wav:
+  Recorded & Produced by: craigsmith ("G26-09-Jars Break.wav", Sound #438326)
+  License: Creative Commons Zero 1.0 Universal (CC0 - Public Domain Dedication)
+  Source: https://freesound.org/people/craigsmith/sounds/438326/
